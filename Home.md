@@ -4,3 +4,6 @@ back ground
 
 purpose
 -소프트애웨어를 하나 만듬으로서 소프트웨어 개발 과정을 이해한다.
+
+schedule
+-8/9~8/16
