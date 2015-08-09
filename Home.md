@@ -10,3 +10,7 @@ schedule
 
 member
 -아빠,나
+
+tools
+컴퓨터,schratch,연필,종이
+
