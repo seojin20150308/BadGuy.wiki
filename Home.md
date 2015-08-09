@@ -7,3 +7,6 @@ purpose
 
 schedule
 -8/9~8/16
+
+member
+-아빠,나
