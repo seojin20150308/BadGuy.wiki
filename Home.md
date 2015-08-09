@@ -1,1 +1,3 @@
-Welcome to the BadGuy wiki!
+back ground 
+-로봇에 들어가는 소프트웨어를 개발해보고 싶다.
+그러기 위해서는 훈 련이 필요하기 때문에 미리미리 공부해야겠
