@@ -96,3 +96,6 @@ Troll tried to catch a troll and person run away to! the person have to go to th
 
 ## 5.3 Boss
 [Figure Boss blocks]
+
+# 6. Screenshots
+
