@@ -84,4 +84,15 @@ Troll tried to catch a troll and person run away to! the person have to go to th
 * Go through the obstacle
 
 ## 4.3 Boss
+[Figure Boss]
 * Gush the fire
+
+# 5. Implementation
+## 5.1 Person
+[Figure person blocks]
+
+## 5.2 Troll
+[Figure Troll blocks]
+
+## 5.3 Boss
+[Figure Boss blocks]
