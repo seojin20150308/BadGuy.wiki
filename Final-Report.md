@@ -43,3 +43,23 @@ Some of them additionally introduce shifts in underlying approach to computing, 
 The source-code of Scratch and its derivatives are based on Squeak, which is based on Smalltalk-80. Version 2 of Scratch is implemented in ActionScript, with an experimental JavaScript-based interpreter being developed in parallel.
 
 Catrobat is a visual programming language for smartphones and tablets inspired by Scratch. Pocket Code is an app with which you can create, download and upload programs created in Catrobat. Catrobat and Pocket Code are available under open source licenses.
+
+## 2.5 References
+* WikiPedia Scratch (programming language) - https://en.wikipedia.org/wiki/Scratch_(programming_language)
+
+# 3. Requirement
+
+# 3.1 Game Story
+In the village, there have a person. the troll live fare away in the cave.one day, he found a house! and he try to eat the person.but the person sawed a troll first!
+
+Troll tried to catch a troll and person run away to! the person have to go to the castle. Because it is safe inside. wile they are running, there have some obstacle. person have to jump 1 or 2 or 3 times to go overcome the obstacle. later there have a boss we need to jump 3 times to go overcome the boss. After we do that,than it's mission clear.
+
+# 3.2 The end of the game
+* get into the castle
+
+# 3.3 Characters
+* Person:run and overcome the obstacle
+* Troll:try to kill the person
+* Boss: try to kill the person
+* Obstacle:fall,block,flying block
+
