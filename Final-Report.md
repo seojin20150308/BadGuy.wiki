@@ -71,3 +71,17 @@ Troll tried to catch a troll and person run away to! the person have to go to th
 ### Obstacle
 * Fall, Block, Flying block
 
+# 4. Design
+
+## 4.1 Person
+[Figure person]
+* If we press the space,jump 1 time,jump 2 time,jump 3 time
+* If troll catch a person, it's game over.
+* If person accidentally hit by a fire, it is game over.
+
+## 4.2 Troll
+[Figure Troll]
+* Go through the obstacle
+
+## 4.3 Boss
+* Gush the fire
