@@ -14,3 +14,13 @@ member
 tools
 컴퓨터,schratch,연필,종이
 
+back ground-I want to make a software that is use for robot.But,i need some practice to make a software
+so,i need to practice math and English.
+
+purpose-make a software and understand what we do when we make a software.
+
+schedule-8/9~8/31
+
+member-dad and me
+
+tools-computer,schratch,pencil and paper
