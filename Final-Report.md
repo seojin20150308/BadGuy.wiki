@@ -49,17 +49,25 @@ Catrobat is a visual programming language for smartphones and tablets inspired b
 
 # 3. Requirement
 
-# 3.1 Game Story
+## 3.1 Game Story
 In the village, there have a person. the troll live fare away in the cave.one day, he found a house! and he try to eat the person.but the person sawed a troll first!
 
 Troll tried to catch a troll and person run away to! the person have to go to the castle. Because it is safe inside. wile they are running, there have some obstacle. person have to jump 1 or 2 or 3 times to go overcome the obstacle. later there have a boss we need to jump 3 times to go overcome the boss. After we do that,than it's mission clear.
 
-# 3.2 The end of the game
+## 3.2 The end of the game
 * get into the castle
 
-# 3.3 Characters
-* Person:run and overcome the obstacle
-* Troll:try to kill the person
-* Boss: try to kill the person
-* Obstacle:fall,block,flying block
+## 3.3 Characters
+
+### Person
+* Run and Overcome the obstacle
+
+### Troll
+* Try to kill the person
+
+### Boss
+* Try to kill the person
+
+### Obstacle
+* Fall, Block, Flying block
 
